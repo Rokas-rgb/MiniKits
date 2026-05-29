@@ -1,0 +1,4 @@
+name: MiniKits
+version: '1.0'
+main: me.rokasrgb.miniKits.MiniKits
+api-version: '1.21'
